@@ -1,0 +1,3 @@
+Enter starting player for game 1 (0 for Carlsen, 1 for Caruana): 0
+Enter base strength for Carlsen: 9
+Enter base strength for Caruana: 8

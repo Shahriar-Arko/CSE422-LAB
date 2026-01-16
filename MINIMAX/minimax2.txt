@@ -1,0 +1,4 @@
+Enter who goes first (0 for Light, 1 for L): 0
+Enter the cost of using Mind Control: 0.25
+Enter base strength for Light: 10
+Enter base strength for L: 8
